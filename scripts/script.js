@@ -50,7 +50,7 @@ navLinks.forEach(link => {
 // Efeito de digitação
 const textos = [
   "Renan Navarro",
-  "Front-End Developer",
+  "Dev Front-End",
   "UI Designer",
   "Web Developer"
 ];
