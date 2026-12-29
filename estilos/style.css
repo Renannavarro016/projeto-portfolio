@@ -6,33 +6,41 @@
   box-sizing: border-box;
 }
 
+
 :root {
-  --fundo-principal: #f5f5f5;
-  --texto: #222222;
-  --texto-inverso: #ffffff;
-  --destaque-header: linear-gradient(90deg, #0077ff, #285a83);
-  --destaque: #0077ff;
-  --destaque-inverso: #66bbff;
-  --fundo-card: #ffffff;
+  --fundo-principal: #F5F1EB;
+  --texto: #2B211B;
+  --texto-inverso: #FFFFFF;
+
+  --destaque-header: linear-gradient(90deg, #6F4E37, #A67C5B);
+
+  --destaque: #8B6548;
+  --destaque-inverso: #D6B99B;
+
+  --fundo-card: #FFFFFF;
 }
 
 body.escuro {
-  --fundo-principal: #3a3a3a;
-  --texto: #cccccc;
-  --texto-inverso: #a3a3a3;
-  --destaque-header: linear-gradient(90deg,#1b1b1b, #464646);
-  --destaque: #3488e9;
-  --destaque-inverso: #588acc;
-  --fundo-card: #202020;
+  --fundo-principal: #0D1117;
+  --texto: #E6EDF3;
+  --texto-inverso: #9299A3;
 
+  --destaque-header: linear-gradient(90deg, #080C12, #1B2029);
+
+  --destaque: #9878C8;
+  --destaque-inverso: #B69AE0;
+
+  --fundo-card: #161D27;
 }
 
 body {
   font-family: Verdana, Geneva, Tahoma, sans-serif;
-  line-height: 1.5em;
+  line-height: 1.4em;
+  font-size: 0.5;
   background-color: var(--fundo-principal);
   color: var(--texto);
   transition: all 0.5s;
+  font-size: 0.8em;
 }
 
 header {
@@ -222,38 +230,11 @@ article h2 {
 .video-container p {
   display: block;
   margin: auto;
-  padding-top: 20px;
   justify-content: center;
   text-align: center;
   font-size: .7em;
   color: var(--destaque);
   cursor: pointer;
-}
-
-.video-container {
-  position: relative;
-  width: 100%;
-  margin: auto;
-  aspect-ratio: 16/9;
-}
-
-.video-container video {
-  display: block;
-  margin: auto;
-  position: absolute;
-  top: 50px;
-  left: 0;
-  right: 0;
-  width: 80%;
-  height: 80%;
-  border-radius: 10px;
-  transition: .5s;
-  box-shadow: 2px 3px 3px 3px #0077ff13;
-}
-
-.video-container video:hover {
-  cursor: pointer;
-  transition: .5s;
 }
 
 #skill-container {
@@ -624,4 +605,25 @@ footer #socials .contato .email a {
     max-height: 270px;
     max-width: 500px;
   }
+}
+
+/* SCROLL REVEAL */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
 }
